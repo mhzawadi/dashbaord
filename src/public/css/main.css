@@ -555,7 +555,7 @@ a {
 
 @media (min-width: 769px) {
   .Home_SettingsButton__Qvn8C {
-    visibility:visible;
+    visibility: visible;
   }
 }
 
@@ -733,6 +733,7 @@ a {
   font-weight: 700;
   font-size: 4em;
   display: inline-block;
+  margin-left: 1em;
 }
 
 .Header_Header__2oavH p {
@@ -740,26 +741,25 @@ a {
   font-weight: 300;
   text-transform: uppercase;
   height: 30px;
+  margin-left: 10em;
 }
 
 .Header_HeaderMain__ZUhf5 {
   display: -webkit-flex;
   display: flex;
-  -webkit-justify-content: space-between;
-  justify-content: space-between;
   -webkit-align-items: center;
   align-items: center;
-  margin-bottom: 2.5rem;
 }
 
 .Header_SettingsLink__3ublJ {
   visibility: visible;
-  color: var(--color-accent)
+  color: var(--color-accent);
 }
 
 @media (min-width: 769px) {
   .Header_SettingsLink__3ublJ {
-    visibility:hidden;
+    visibility: hidden;
+    display: none;
   }
 }
 
