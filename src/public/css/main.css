@@ -444,6 +444,9 @@ a {
   .horwoodimg {
   width: 100%;
   }
+  .Header_Header__2oavH h1 {
+    margin-left: 10px;
+  }
 }
 
 @media (min-width: 700px) {
