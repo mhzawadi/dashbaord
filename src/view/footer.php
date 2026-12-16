@@ -1,7 +1,7 @@
       </div>
     </div>
     <script src="https://code.iconify.design/1/1.0.6/iconify.min.js"></script>
-    <script src="/js/bundle.min.js?v2.2"></script>
+    <script src="/js/bundle.min.js?v2.3"></script>
   </body>
 </html>
 <script>
