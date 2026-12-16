@@ -1,0 +1,28 @@
+name: "Run pre-commit"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Run Pre Commit
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout code
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Commit updated change log
+        run: |
+          python3.13 -m pip install pre-commit
+          pre-commit run --show-diff-on-failure --color=always
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add *
+          git commit -m "chor: run pre-commit" || exit 0
+          git push
