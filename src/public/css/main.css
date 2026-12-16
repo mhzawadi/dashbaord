@@ -315,12 +315,6 @@ a {
   margin: 5px auto;
 }
 
-@media (min-width: 1200px) {
-  .Layout_Container__2Hv3J {
-    width:92%;
-  }
-}
-
 .Home_SettingsButton__Qvn8C .iconify {
   color: var(--color-background);
   width: 90%;
@@ -437,24 +431,6 @@ a {
   cursor: pointer;
 }
 
-@media (max-width: 699px) {
-  .ModalForm_ModalForm__KUznX {
-    width:90%;
-  }
-  .horwoodimg {
-  width: 100%;
-  }
-  .Header_Header__2oavH h1 {
-    margin-left: 10px;
-  }
-}
-
-@media (min-width: 700px) {
-  .ModalForm_ModalForm__KUznX {
-    width: 612px;
-  }
-}
-
 .ActionButton_ActionButton__3Ckgw {
   border: 1.5px solid var(--color-accent);
   border-radius: 4px;
@@ -556,12 +532,6 @@ a {
   opacity: 1;
 }
 
-@media (min-width: 769px) {
-  .Home_SettingsButton__Qvn8C {
-    visibility: visible;
-  }
-}
-
 .Home_HomeSpace__2q0OU {
   height: 20px;
 }
@@ -571,14 +541,6 @@ a {
   grid-template-columns: repeat(auto-fill, 275px);
   gap: 20px 10px;
   margin-bottom: 3em;
-}
-
-@media (max-width: 500px) {
-  .AppGrid_AppGrid__33iLW {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, 99%);
-    gap: 20px 10px;
-  }
 }
 
 .AppCard_AppCard__1V2_0 {
@@ -604,11 +566,6 @@ a {
   color: var(--color-primary);
   margin-bottom: -4px;
 }
-@media (max-width: 500px) {
-  .AppCard_AppCardDetails__tbAhY h5 {
-    font-size: 1.5em;
-  }
-}
 
 .AppCard_AppCardDetails__tbAhY span {
   color: var(--color-accent);
@@ -616,18 +573,6 @@ a {
   font-size: .8em;
   opacity: 1;
   overflow: hidden;
-}
-
-@media (min-width: 500px) {
-  .AppCard_AppCard__1V2_0 {
-    padding:2px;
-    border-radius: 4px;
-    transition: all .1s;
-  }
-
-  .AppCard_AppCard__1V2_0:hover {
-    background-color: rgba(0,0,0,.2);
-  }
 }
 
 .AppCard_CustomIcon__2hMRh {
@@ -642,13 +587,6 @@ a {
   display: grid;
   grid-template-columns: repeat(auto-fill, 275px);
   gap: 30px 10px;
-}
-
-@media (max-width: 500px) {
-  .BookmarkGrid_BookmarkGrid__26LlR {
-    grid-template-columns:repeat(auto-fill, 99%);
-    gap: 30px 10px;
-  }
 }
 
 .BookmarkCard_BookmarkCard__1GmHc h3 {
@@ -736,7 +674,6 @@ a {
   font-weight: 700;
   font-size: 4em;
   display: inline-block;
-  margin-left: 1em;
 }
 
 .Header_Header__2oavH p {
@@ -757,13 +694,6 @@ a {
 .Header_SettingsLink__3ublJ {
   visibility: visible;
   color: var(--color-accent);
-}
-
-@media (min-width: 769px) {
-  .Header_SettingsLink__3ublJ {
-    visibility: hidden;
-    display: none;
-  }
 }
 
 .WeatherWidget_WeatherWidget__1Wn8c {
@@ -792,12 +722,6 @@ a {
 
 .WeatherWidget_WeatherDetails__2JUm1 span:last-child {
   padding-top: 5px;
-}
-
-@media (min-width: 600px) {
-  .WeatherWidget_WeatherWidget__1Wn8c {
-    visibility:visible;
-  }
 }
 
 .Apps_ActionsContainer__1Nn5v {
@@ -858,18 +782,6 @@ a {
   border-left: 3px solid var(--color-primary)
 }
 
-@media (min-width: 480px) {
-  .Settings_Settings__2WEZf {
-    grid-template-columns: 10% 90%;
-  }
-}
-
-@media (min-width: 500px) {
-  .Settings_Settings__2WEZf {
-    grid-template-columns: 1fr 3fr;
-  }
-}
-
 .ThemePreview_ThemePreview__2akEy {
   width: 100%;
   display: -webkit-flex;
@@ -903,30 +815,11 @@ a {
   height: 50px;
 }
 
-@media (min-width: 340px) {
-  .ThemePreview_ColorPreview__34jck {
-    width:40px;
-    height: 40px;
-  }
-}
-
 .ThemeGrid_ThemerGrid__lljvq {
   width: 100%;
   display: grid;
   grid-template-columns: 1fr;
   grid-auto-rows: 100px;
-}
-
-@media (min-width: 340px) {
-  .ThemeGrid_ThemerGrid__lljvq {
-    grid-template-columns:1fr 1fr;
-  }
-}
-
-@media (min-width: 680px) {
-  .ThemeGrid_ThemerGrid__lljvq {
-    grid-template-columns:1fr 1fr 1fr;
-  }
 }
 
 .ThemeBuilder_ThemeBuilder__2H2mb {
@@ -987,19 +880,6 @@ a {
   margin: 0 auto;
 }
 
-@media (min-width: 769px) {
-  .Container {
-    /* padding: 25px 40px; */
-    width: 90%;
-  }
-}
-
-@media (min-width: 1201px) {
-  .Container {
-    padding: 50px 250px;
-  }
-}
-
 .draggable {
   cursor: move;
   user-select: none;
@@ -1008,4 +888,107 @@ a {
 .horwodimg img {
   max-width: 100%;
   height: auto;
+}
+
+@media (min-width: 340px) {
+  .ThemePreview_ColorPreview__34jck {
+    width:40px;
+    height: 40px;
+  }
+  .ThemeGrid_ThemerGrid__lljvq {
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media (min-width: 480px) {
+  .Settings_Settings__2WEZf {
+    grid-template-columns: 10% 90%;
+  }
+}
+
+@media (min-width: 500px) {
+  .AppCard_AppCard__1V2_0 {
+    padding:2px;
+    border-radius: 4px;
+    transition: all .1s;
+  }
+
+  .AppCard_AppCard__1V2_0:hover {
+    background-color: rgba(0,0,0,.2);
+  }
+  .Settings_Settings__2WEZf {
+    grid-template-columns: 1fr 3fr;
+  }
+}
+@media (max-width: 500px) {
+  .AppGrid_AppGrid__33iLW {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 99%);
+    gap: 20px 10px;
+  }
+  .AppCard_AppCardDetails__tbAhY h5 {
+    font-size: 1.5em;
+  }
+  .BookmarkGrid_BookmarkGrid__26LlR {
+    grid-template-columns:repeat(auto-fill, 99%);
+    gap: 30px 10px;
+  }
+}
+@media (min-width: 600px) {
+  .WeatherWidget_WeatherWidget__1Wn8c {
+    visibility: visible;
+  }
+}
+
+@media (min-width: 680px) {
+  .ThemeGrid_ThemerGrid__lljvq {
+    grid-template-columns:1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 699px) {
+  .ModalForm_ModalForm__KUznX {
+    width:90%;
+  }
+  .horwoodimg {
+  width: 100%;
+  }
+  .Header_Header__2oavH h1 {
+    margin-left: 10px;
+  }
+}
+
+@media (min-width: 700px) {
+  .ModalForm_ModalForm__KUznX {
+    width: 612px;
+  }
+  .Header_Header__2oavH h1 {
+    margin-left: 1em;
+  }
+}
+
+@media (min-width: 769px) {
+  .Home_SettingsButton__Qvn8C {
+    visibility: visible;
+  }
+  .Header_SettingsLink__3ublJ {
+    visibility: hidden;
+    display: none;
+  }
+  .Container {
+    /* padding: 25px 40px; */
+    width: 90%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .Layout_Container__2Hv3J {
+    width:92%;
+  }
+}
+
+@media (min-width: 1201px) {
+  .Container {
+    padding: 50px 250px;
+  }
 }
