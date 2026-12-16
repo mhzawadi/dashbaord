@@ -672,7 +672,6 @@ a {
 .Header_Header__2oavH h1 {
   color: var(--color-primary);
   font-weight: 700;
-  font-size: 4em;
   display: inline-block;
 }
 
@@ -955,6 +954,10 @@ a {
   }
   .Header_Header__2oavH h1 {
     margin-left: 11px;
+    font-size: 3em;
+  }
+  .Header_Header__2oavH p {
+    margin-left: 7em;
   }
 }
 
@@ -964,6 +967,10 @@ a {
   }
   .Header_Header__2oavH h1 {
     margin-left: 1em;
+    font-size: 4em;
+  }
+  .Header_Header__2oavH p {
+    margin-left: 10em;
   }
 }
 
