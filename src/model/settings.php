@@ -56,6 +56,25 @@ class settings extends json{
    * @param type var Description
    * @return return type
    */
+  public function get_theme(){
+    $theme = explode(';',$this->settings['defaultTheme']);
+    if(count($theme) < 3){
+      $theme = $this->themes['themes'][0]['colors'];
+      $colours = $theme['primary'].';'.$theme['accent'].';'.$theme['background'].';'.$theme['app_button'].';'.$theme['bookmark_button'];
+      $this->settings['defaultTheme'] = $colours;
+      $this->save_to_file('../../user_data/settings.json', $this->settings);
+    }
+    return $theme;
+  }
+
+  /**
+   * undocumented function summary
+   *
+   * Undocumented function long description
+   *
+   * @param type var Description
+   * @return return type
+   */
   public function get_oauth(){
     return $this->set_http($this->settings['oauth']);
   }
