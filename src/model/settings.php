@@ -49,9 +49,26 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
+   * Get theme colours
    *
-   * Undocumented function long description
+   * get theme colours, pull in top theme if the defualt is not an array
+   *
+   * @param type var Description
+   * @return return type
+   */
+  public function get_theme(){
+    $theme = explode(';',$this->settings['defaultTheme']);
+    if(count($theme) < 3){
+      $theme = $this->themes['themes'][0]['colors'];
+      $colours = $theme['primary'].';'.$theme['accent'].';'.$theme['background'].';'.$theme['app_button'].';'.$theme['bookmark_button'];
+      $this->settings['defaultTheme'] = $colours;
+      $this->save_to_file('../../user_data/settings.json', $this->settings);
+    }
+    return $theme;
+  }
+
+  /**
+   * Get oauth settings
    *
    * @param type var Description
    * @return return type
@@ -61,9 +78,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * load in custom CSS
    *
    * @param type var Description
    * @return return type
@@ -77,9 +92,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * Get all themes
    *
    * @param type var Description
    * @return return type
@@ -89,9 +102,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * Save new settings to jaon file
    *
    * @param type var Description
    * @return return type

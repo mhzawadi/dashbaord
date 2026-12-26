@@ -38,7 +38,7 @@ class DashboardController{
     }
     $this->settings = new settings;
     $this->setting_obj = $this->settings->get_settings();
-    $this->theme = explode(';',$this->setting_obj['defaultTheme']);
+    $this->theme = $this->settings->get_theme();
     $this->greeting = $this->settings->greeting();
     $this->application = new application($this->setting_obj['useOrdering']);
     $this->application_view = new application_view;
