@@ -1,6 +1,74 @@
 # Changelog
 
 
+## v0.1.7 (2026-12-26)
+
+### New
+
+*  pre-commit action. [Matthew Horwood]
+
+*  update JWT. [Matthew Horwood]
+
+*  use auto workflows. [Matthew Horwood]
+
+*  repository_dispatch. [Matthew Horwood]
+
+### Fix
+
+*  versioned. [Matthew Horwood]
+
+### Documentation
+
+*  update CHANGELOG.md. [github-actions]
+
+### Changes
+
+*  update composer lock file. [Matthew Horwood]
+
+*  try this. [Matthew Horwood]
+
+### Other
+
+* 0.1.7 (#181) [Matthew Horwood]
+
+  * DASHB-639/Move date text
+
+  feat: move the date text
+  feat: reorder the geader
+  feat: add lines to how where things start
+
+  * bug: drop spacing
+
+  * feat: sort media tags in css
+
+  * feat: pre-commit action
+
+  * chor: build hash
+
+  * chor: fix css
+
+  * DASHB-643
+
+  chor: fix no default theme
+
+  * DASHB-643
+
+  doc: update functions
+
+* DASHB-639/Move date text (#180) [Matthew Horwood]
+
+  * DASHB-639/Move date text
+
+  feat: move the date text
+  feat: reorder the geader
+  feat: add lines to how where things start
+  bug: drop spacing
+  feat: sort media tags in css
+  feat: pre-commit action
+  chor: build hash
+  chor: fix css
+
+
 ## v0.1.6 (2026-11-24)
 
 ### Other
