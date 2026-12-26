@@ -49,9 +49,9 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
+   * Get theme colours
    *
-   * Undocumented function long description
+   * get theme colours, pull in top theme if the defualt is not an array
    *
    * @param type var Description
    * @return return type
@@ -68,9 +68,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * Get oauth settings
    *
    * @param type var Description
    * @return return type
@@ -80,9 +78,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * load in custom CSS
    *
    * @param type var Description
    * @return return type
@@ -96,9 +92,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * Get all themes
    *
    * @param type var Description
    * @return return type
@@ -108,9 +102,7 @@ class settings extends json{
   }
 
   /**
-   * undocumented function summary
-   *
-   * Undocumented function long description
+   * Save new settings to jaon file
    *
    * @param type var Description
    * @return return type
